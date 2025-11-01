@@ -1,0 +1,350 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: #c7eaef;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #ffffffa0;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 0 8px 8px rgba(80, 77, 77, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #11035a;
+  font-weight: bolder;
+}
+
+p {
+  text-align: center;
+  padding: 0px;
+  margin-top: 2px;
+  margin-bottom: 50px;
+  color: #9097d3;
+  font-weight: bold;
+}
+
+/* Filter and Input */
+.filter-task {
+  background-color: #94d2f6b9;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  box-shadow: 0 0 4.5px 4.5px rgba(73, 137, 202, 0.105);
+  outline: none;
+}
+
+.filter-task select,
+.filter-task input {
+  flex: 1;
+  min-width: 150px;
+  padding: 8px;
+  border: none;
+  border-radius: 10px;
+  color: #707272;
+  font-weight: bold;
+  background-color: #ffffff;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.filter-task select:focus {
+  border-color: #0f0259;
+  outline: none;
+}
+
+#searchinput:focus {
+  border-color: #0f0259;
+  outline: none;
+}
+
+.filter-task select:hover {
+  border-color: #120551;
+  box-shadow: 0 0 0 3px rgba(3, 18, 102, 0.488);
+}
+
+.todo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-form input,
+.todo-form textarea,
+.todo-form select {
+  flex: 1;
+  min-width: 150px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  color: #707272;
+  font-weight: bold;
+  background-color: #ffffff;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.todo-form textarea:focus {
+  border-color: #0f0259;
+  outline: none;
+}
+
+#input-task:focus {
+  border-color: #0f0259;
+  outline: none;
+}
+
+#task-date:focus,
+#task-time:focus {
+  border-color: #0f0259;
+  outline: none;
+}
+
+.todo-form textarea:hover,
+input:hover,
+select:hover {
+  border-color: #0f0259;
+  outline: none;
+}
+
+.todo-form textarea:hover,
+input:hover,
+select:hover {
+  border-color: #120551;
+  box-shadow: 0 0 0 3px rgba(3, 18, 102, 0.488);
+}
+
+.todo-form button {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+#addbtn {
+  background-color: #2a3ab4;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+#addbtn:hover {
+  background-color: #1b2782;
+}
+
+#deleteAllBtn {
+  background-color: #bb2020;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+#deleteAllBtn:hover {
+  background-color: #a71b1b;
+}
+
+/* ToDo List */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.todo-item {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Status Colors */
+.todo-item.pending {
+  background-color: #ffffff;
+  box-shadow: 0 8px 8px rgba(77, 77, 80, 0.31);
+}
+
+.todo-item.onProgress {
+  background-color: #8cc3f955;
+  box-shadow: 0 8px 8px rgba(77, 77, 80, 0.31);
+}
+
+.todo-item.complete {
+  background-color: #dcfce7;
+  box-shadow: 0 8px 8px rgba(77, 77, 80, 0.31);
+}
+
+/* Priority Colors */
+.todo-item.low {
+  border-left: 20px solid #22c55e;
+}
+.todo-item.medium {
+  border-left: 20px solid #facc15;
+}
+.todo-item.high {
+  border-left: 20px solid #ef4444;
+}
+
+/* Text */
+.todo-text strong {
+  font-size: 1.1rem;
+  color: #000000;
+}
+.todo-text small {
+  padding: 8px;
+  padding-left: 0px;
+  padding-bottom: 0px;
+  display: block;
+  color: #1f2022;
+}
+.todo-text p {
+  margin: 8px 0;
+  color: #374151;
+}
+.todo-text em {
+  display: block;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.status-btn {
+  background-color: #b1cced;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  width: 100%;
+  font-weight: bold;
+}
+
+.status-btn:hover {
+  background-color: #5a5f6b;
+}
+
+.delete-btn {
+  background-color: #d41b1b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+.delete-btn:hover {
+  background-color: #a91919;
+}
+
+/* Priority tag */
+.priority-tag {
+  display: inline-block;
+  background-color: #a8e2ff;
+  color: #202224;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+
+.date-time {
+  display: flex;
+  gap: 10px;
+}
+
+/* Warna tombol status per status */
+.btn-blue {
+  background-color: #60a5fa;
+}
+.btn-blue:hover {
+  background-color: #2563eb;
+}
+
+.btn-yellow {
+  background-color: #facc15;
+  color: #1e293b;
+}
+.btn-yellow:hover {
+  background-color: #eab308;
+}
+
+.btn-green {
+  background-color: #4ade80;
+  color: #14532d;
+}
+.btn-green:hover {
+  background-color: #22c55e;
+}
+
+/* Garis tengah untuk task yang sudah selesai */
+.completed strong,
+.completed p,
+.completed small {
+  text-decoration: line-through;
+  color: #756f6f;
+}
+
+/* Warna overdue */
+.overdue {
+  border-left: 18px solid #dc2626 !important;
+  background-color: #ffc0c0 !important;
+}
+
+.overdue-text {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+/* Alert manis */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%) scale(0.9);
+  background: #be4040;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+  opacity: 0;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.alert-box.show {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}
+
+footer p {
+  margin-bottom: 10px;
+}

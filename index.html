@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>✨ Task List ✨</h1>
+      <p>To do everyday!</p>
+
+      <!-- Filter & Sort -->
+      <div class="filter-task">
+        <input type="text" id="searchinput" placeholder="search task..." />
+
+        <select id="filtertask">
+          <option value="all">All task</option>
+          <option value="complete">Completed</option>
+          <option value="onProgress">On Progress</option>
+          <option value="pending">Not Start</option>
+        </select>
+
+        <select id="sorttask">
+          <option value="default">Sort by...</option>
+          <option value="date">Date (Closest First)</option>
+          <option value="priority">Priority</option>
+        </select>
+      </div>
+
+      <!-- Form Input -->
+      <div class="todo-form">
+        <input type="text" id="input-task" placeholder="Input task here..." />
+        <div class="date-time">
+          <input type="date" id="task-date" />
+          <input type="time" id="task-time" />
+        </div>
+        <textarea
+          id="task-detail"
+          placeholder="Input task detail here..."
+        ></textarea>
+        <select id="task-priority">
+          <option value="Low" selected>Select Priority</option>
+          <option value="Low">Low Priority</option>
+          <option value="Medium">Medium Priority</option>
+          <option value="High">High Priority</option>
+        </select>
+        <button id="addbtn">Add Task</button>
+        <button id="deleteAllBtn" class="delete-all-btn">Delete All</button>
+      </div>
+
+      <!-- List ToDo -->
+      <div id="todoList" class="todo-list"></div>
+    </div>
+
+    <footer>
+      <p>Made With Love,</p>
+      <p>-S3-</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
